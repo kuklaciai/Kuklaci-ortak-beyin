@@ -6,7 +6,7 @@ Her şey kendi bilgisayarında, tek bir dosyada durur. Sunucu, hesap ve ek paket
 
 ## Neden lazım?
 
-Yeni bir sohbet açtığında ajan çoğu şeyi unutur. Oyunda her açılışta karakteri baştan yaratmak gibi. Ortak Beyin senin **kayıt dosyan**: ajan işe başlarken kaydı yükler, iş bitince yeni kararı kaydeder.
+Yeni bir sohbet açtığında ajan çoğu şeyi unutur. Ortak Beyin kararlarını saklar: ajan işe başlarken notları okur, iş bitince yeni kararı kaydeder.
 
 ## Kurulum
 
