@@ -1,0 +1,7 @@
+veri/
+edit/
+.env
+.env.*
+node_modules/
+__pycache__/
+*.sqlite*
