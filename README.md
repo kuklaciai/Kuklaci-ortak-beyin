@@ -1,6 +1,12 @@
 # Kuklaci Ortak Beyin
 
-Claude Code ve Codex gibi farklı yapay zeka ajanlarının **aynı hafızayı** kullanmasını sağlar. Birine söylediğin kararı diğeri de bilir.
+![Kuklacı Ortak Beyin: ajanlar için ortak hafıza](gorseller/kapak.png)
+
+Claude Code, Codex ve Antigravity (Gemini) gibi farklı yapay zeka ajanlarının **aynı hafızayı** kullanmasını sağlar. Birine söylediğin kararı diğeri de bilir.
+
+**[Kuruluma geç](#kurulum)** · [Komutlar](#komutlar) · [Ajan talimatı](AJAN-TALIMATI.md) · [YouTube](https://www.youtube.com/@kuklaciai)
+
+Windows · macOS · Linux &nbsp;|&nbsp; Node.js 22.13+ &nbsp;|&nbsp; [MIT lisansı](LICENSE)
 
 Her şey kendi bilgisayarında, tek bir dosyada durur. Sunucu, hesap ve ek paket yoktur.
 
@@ -27,6 +33,7 @@ node ortak-beyin.mjs baslangic
 |---|---|
 | Claude Code | `~/.claude/CLAUDE.md` |
 | Codex | `~/.codex/AGENTS.md` |
+| Antigravity (Gemini) | `~/.gemini/GEMINI.md` |
 
 ## Komutlar
 
